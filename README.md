@@ -1,11 +1,13 @@
 I study Mathematics at the University of Heidelberg.
 
-**Human-Machine Interaction**: <br> Using [stenographic](https://en.wikipedia.org/wiki/Stenotype) principles and conceps from different [Conlangs](https://en.wikipedia.org/wiki/Constructed_language) to develop my own (semantic) stenography theory. I also build the hardware myself: from custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
+**Human-Machine Interaction**: <br> Using stenographic principles and concepts from different [conlangs](https://en.wikipedia.org/wiki/Constructed_language) to develop my own (semantic) stenography theory. I also build the hardware myself: from custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
 
-**Radioastronomy**: <br> Currently building a small array with dipol antennas.
+**Radio Astronomy**: <br> Currently building a small array with dipole antennas.
 
-**NixOS**: <br> everything has to be customizable. Hyprland, Qutebrowser, Quickshell.
+**NixOS**: <br> Everything has to be customizable: Hyprland, Qutebrowser, Quickshell.
 
-**CAD-Designa and 3D-printing**: <br> Essential for all my projects.
+**CAD Design and 3D Printing**: <br> Essential for all my projects.
 
-**Theoritical Physics**: <br> especially interested in high energy physics and early kosmology.
+**Theoretical Physics**: <br> Especially interested in high-energy physics and early cosmology.
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cxuno&layout=compact&theme=tokyonight)
