@@ -9,5 +9,3 @@ I study Mathematics at the University of Heidelberg.
 **CAD Design and 3D Printing**: <br> Essential for all my projects.
 
 **Theoretical Physics**: <br> Especially interested in high-energy physics and early cosmology.
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cxuno&layout=compact&theme=tokyonight)
