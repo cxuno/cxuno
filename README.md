@@ -10,4 +10,4 @@ I study Mathematics at the University of Heidelberg.
 
 **Theoretical Physics**: <br> Especially interested in high-energy physics and early cosmology.
 
-Interested in my projects or have ideas for collaboration? Send me an email!
+Interested in my projects or have ideas for collaboration? Contact me via [email](mailto:cx1@cygnusxone.de) or [matrix](https://matrix.to/#/@cxuno:matrix.org)!
