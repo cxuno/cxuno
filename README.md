@@ -1,8 +1,8 @@
 I study Mathematics at the University of Heidelberg.
 
-**Human-Machine Interaction**: <br> Using stenographic principles and concepts from different [conlangs](https://en.wikipedia.org/wiki/Constructed_language) to develop my own (semantic) stenography theory. I also build the hardware myself: from custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
+**Human-Machine Interaction**: <br> Using stenographic principles and concepts from different conlangs to develop my own (semantic) stenography theory. I also build the hardware myself: from custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves. Co-Founder of the [Sensory Exosuit Project](https://github.com/Sensory-Exosuit).
 
-**Radio Astronomy**: <br> Currently building a small array with dipole antennas.
+**Radio Astronomy**: <br> Currently building a small array with dipole antennas. Part of the [Camelopardalis Astrophysics Group](https://github.com/cxuno/cxuno/edit/main/README.md). 
 
 **NixOS**: <br> Everything has to be customizable: Hyprland, Qutebrowser, Quickshell.
 
