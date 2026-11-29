@@ -1,16 +1,9 @@
 I study Mathematics at the University of Heidelberg.
 
-**Human-Machine Interaction**: <br> From custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
-
-**Stenography**: <br> Using stenographic principles and concepts from different conlangs to develop my own (semantic) stenography theory.
-
-**Radio Astronomy**: <br> Currently building a small array with dipole antennas.
-
-**NixOS**: <br> Everything has to be customizable: Hyprland, Qutebrowser, Quickshell.
-
-**CAD Design and 3D Printing**: <br> Essential for all my projects.
-
-**Theoretical Physics**: <br> Especially interested in high-energy physics and early cosmology.
+<p align="left">
+  <img src="./interests-left.svg" width="49%" alt="Human-Machine Interaction, Stenography, and Radio Astronomy" />
+  <img src="./interests-right.svg" width="49%" alt="NixOS, CAD Design and 3D Printing, and Theoretical Physics" />
+</p>
 
 ---
 
