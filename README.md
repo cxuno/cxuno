@@ -25,6 +25,6 @@ Interested in my projects or have ideas for collaboration? Contact me via [email
   <img src="https://dummyimage.com/2x100/30363d/30363d" width="1" height="100" />
   <img src="https://simpleicons.dev/icons?icons=docker,git,neovim,zsh&perline=2&theme=dark&color=0D1117&iconColor=8B949E" height="200" />
   <img src="https://dummyimage.com/2x100/30363d/30363d" width="1" height="100" />
-  <img src="https://simpleicons.dev/icons?icons=obsidian,latex,wolfram,qmk,sketchup,autodesk,blender,elegoo&perline=4&theme=dark&color=0D1117&iconColor=8B949E" height="200" />
+  <img src="https://simpleicons.dev/icons?icons=obsidian,latex,sketchup,autodesk,blender,elegoo&perline=3&theme=dark&color=0D1117&iconColor=8B949E" height="200" />
 </div>
 
