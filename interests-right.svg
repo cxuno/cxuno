@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="570" viewBox="0 0 800 570" role="img">
+<style>
+.heading{font-family:Arial,Helvetica,sans-serif;font-size:30px;font-weight:700;fill:#f0f6fc}
+.body{font-family:Arial,Helvetica,sans-serif;font-size:23px;fill:#c9d1d9}
+</style>
+<text class="heading" x="0" y="42">NixOS</text>
+<text class="body" x="0" y="85">Everything has to be customizable: Hyprland, Qutebrowser,</text>
+<text class="body" x="0" y="116">Quickshell.</text>
+<text class="heading" x="0" y="190">CAD Design and 3D Printing</text>
+<text class="body" x="0" y="233">Essential for all my projects.</text>
+<text class="heading" x="0" y="307">Theoretical Physics</text>
+<text class="body" x="0" y="350">Especially interested in high-energy physics and early</text>
+<text class="body" x="0" y="381">cosmology.</text>
+</svg>
