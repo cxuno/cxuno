@@ -13,3 +13,9 @@ I study Mathematics at the University of Heidelberg.
 ---
 
 Interested in my projects or have ideas for collaboration? Contact me via [email](mailto:cx1@cygnusxone.de) or [matrix](https://matrix.to/#/@cxuno:matrix.org)!
+
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cxuno&layout=compact&theme=github_dark" height="200" />
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nix,git,github,docker,vim,nodejs,js,python,html,css&perline=5" height="200" />
+</div>
