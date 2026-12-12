@@ -1,6 +1,6 @@
 I study Mathematics at the University of Heidelberg.
 
-**[Human-Machine Interaction](https://github.com/exo-suit)**: <br> From custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
+**[Human-Machine Interaction and Robotics](https://github.com/exo-suit)**: <br> From custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
 
 **[Stenography](https://github.com/cxuno/steno)**: <br> Using stenographic principles and concepts from different conlangs to develop my own (semantic) stenography theory.
 
