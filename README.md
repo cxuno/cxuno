@@ -1,14 +1,14 @@
-I love building things that doesn't exist yet. Some of my projects:
+I love building things that doesn't exist yet. Currently working on:
 
-**[Human-Machine Interaction](https://github.com/exo-suit)**: <br> From custom keyboards with mounting points on a self designed exoskeleton and dynamic mechnisms to input-controlling gloves.
+**[Human-Machine-Interaction](https://github.com/cxuno/steno)**: <br> Using stenographic principles and paradigms from artificial languages to create my own semantic and concept based Human-Machine-Communication System. It's basically a new artificial language with a bidirectional interaction speed equivalent to 400+ WPM.
 
-**[Stenography](https://github.com/cxuno/steno)**: <br> Using stenographic principles and concepts from different conlangs to develop my own (semantic) stenography theory.
+**[Sensory Exosuit](https://github.com/exo-suit)**: <br> Includes a modular exoskeleton with mounting points for devices and sensors. Developing my own input-controlling gloves and AR-Capabilities integration.
 
-**[Radio Astronomy](https://github.com/astrophysicsGroup)**: <br> Currently building a small array with dipole antennas.
+**[Robotics](https://github.com/heidelberg-robotics)**:<br> Engineering Battle Bots with alternative locomotion and weapon systems.
 
-**[Robotics](https://github.com/heidelberg-robotics)**:<br> Engineering an alternative locomotion and weapon systems for Battle Bots.
+**[Radio Astronomy](https://github.com/astrophysicsGroup)**: <br> Building my own phased dipole antenna array.
 
-**NixOS**: <br> Everything has to be customizable: Hyprland, Qutebrowser, Quickshell... a computer is a toy and not a tool!
+**NixOS Ricing**: <br> Hyprland, Quickshell, Dynamic Cross-Toolkit Theming... A computer isn't a tool. It's a playground!
 
 ---
 
