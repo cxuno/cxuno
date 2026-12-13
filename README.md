@@ -6,9 +6,9 @@ I love building things that doesn't exist yet. Some of my projects:
 
 **[Radio Astronomy](https://github.com/astrophysicsGroup)**: <br> Currently building a small array with dipole antennas.
 
-**[Robotics](https://github.com/heidelberg-robotics)**:<br> Engineering an alternative locomotion systems and weapon systems for Battle Bots.
+**[Robotics](https://github.com/heidelberg-robotics)**:<br> Engineering an alternative locomotion and weapon systems for Battle Bots.
 
-**NixOS**: <br> Everything has to be customizable: Hyprland, Qutebrowser, Quickshell... a computer is made to have fun with it!
+**NixOS**: <br> Everything has to be customizable: Hyprland, Qutebrowser, Quickshell... a computer is a toy and not a tool!
 
 ---
 
