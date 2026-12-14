@@ -1,14 +1,14 @@
 I love building things that doesn't exist yet. Currently working on:
 
-**[Human-Machine-Interaction](https://github.com/cxuno/steno)**: <br> Using stenographic principles and paradigms from artificial languages to create my own semantic and concept based Human-Machine-Communication System. It's basically a new artificial language with a bidirectional interaction speed equivalent to 400+ WPM.
+**[Human-Machine-Interaction](https://github.com/cxuno/steno)**: Using stenographic principles and paradigms from artificial languages to create my own semantic and concept based Human-Machine-Communication System. It's basically a new artificial language with a bidirectional interaction speed equivalent to 400+ WPM.
 
-**[Sensory Exosuit](https://github.com/exo-suit)**: <br> Includes a modular exoskeleton with mounting points for devices and sensors. Developing my own input-controlling gloves and AR-Capabilities integration.
+**[Sensory Exosuit](https://github.com/exo-suit)**: Includes a modular exoskeleton with mounting points for devices and sensors. Developing my own input-controlling gloves and AR-Capabilities integration.
 
-**[Robotics](https://github.com/heidelberg-robotics)**:<br> Engineering Battle Bots with alternative locomotion and weapon systems.
+**[Robotics](https://github.com/heidelberg-robotics)**: Engineering Battle Bots with alternative locomotion and weapon systems.
 
-**[Radio Astronomy](https://github.com/astrophysicsGroup)**: <br> Building my own phased dipole antenna array.
+**[Radio Astronomy](https://github.com/astrophysicsGroup)**: Building my own phased dipole antenna array.
 
-**NixOS Ricing**: <br> Hyprland, Quickshell, Dynamic Cross-Toolkit Theming... A computer isn't a tool. It's a playground!
+**NixOS Ricing**: Hyprland, Quickshell, Dynamic Cross-Toolkit Theming... A computer isn't a tool. It's a playground!
 
 ---
 
@@ -24,7 +24,7 @@ Interested in my projects or have ideas for collaboration? Contact me via [email
 
 
   <!-- System & Development Tools -->
-  <img src="https://simpleicons.dev/icons?icons=linux,nixos,docker,git,neovim,zsh&perline=3&theme=dark&color=0D1117&iconColor=8B949E" height="150" />
+  <img src="https://simpleicons.dev/icons?icons=linux,docker,git,nixos,neovim,zsh&perline=3&theme=dark&color=0D1117&iconColor=8B949E" height="150" />
 
   <img src="https://dummyimage.com/2x150/30363d/30363d" width="1" height="100" />
 
@@ -34,6 +34,6 @@ Interested in my projects or have ideas for collaboration? Contact me via [email
   <img src="https://dummyimage.com/2x150/30363d/30363d" width="1" height="100" />
 
   <!-- Software & Design -->
-  <img src="https://simpleicons.dev/icons?icons=latex,sketchup,autodesk,blender&perline=2&theme=dark&color=0D1117&iconColor=8B949E" height="150" />
+  <img src="https://simpleicons.dev/icons?icons=elegoo,sketchup,autodesk,blender&perline=2&theme=dark&color=0D1117&iconColor=8B949E" height="150" />
 
 </div>
